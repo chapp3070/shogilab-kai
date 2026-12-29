@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; img-src 'self'; font-src 'self'; base-uri 'none'; form-action 'none'">
+<title>将棋ラボ・改（Android アプリ）</title>
+<meta name="description" content="研究した定跡を枝分かれの図にまとめ、稽古で覚える将棋アプリ。Web アプリ「将棋ラボ」を Android 向けに作り直した改造版を配布しています。">
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f8faf2" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#25352c" media="(prefers-color-scheme: dark)">
+<link rel="canonical" href="https://chapp3070.github.io/shogilab-kai/">
+<link rel="icon" href="img/icon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/joban-mincho-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:title" content="将棋ラボ・改">
+<meta property="og:description" content="研究した定跡を枝分かれの図にまとめ、稽古で覚える将棋アプリ。Web アプリ「将棋ラボ」の Android 向け改造版。">
+<meta property="og:url" content="https://chapp3070.github.io/shogilab-kai/">
+<meta property="og:image" content="https://chapp3070.github.io/shogilab-kai/img/ogp.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="将棋ラボ・改のアイコンと、横歩取りの変化図">
+<meta name="twitter:card" content="summary_large_image">
+</head>
+<body>
+
+<header class="hero">
+<div class="hero-in">
+<div class="intro">
+<h1><img src="img/icon.svg" alt="" width="52" height="52"><span>将棋ラボ<span>・改</span></span></h1>
+<p class="lead"><span>研究した定跡を</span><span>枝分かれの図にまとめ、</span><span>稽古で覚える将棋アプリです。</span></p>
+<p>skiri7kenteki さんの Web アプリ「将棋ラボ」の<a href="#license">改造版</a>です。元の作者は関わっていません。</p>
+<div class="get">
+<a class="button" href="https://github.com/chapp3070/joban-tree/releases/download/android-v0.2.0/shogilabkai-0.2.0.apk"><strong>アプリをダウンロード</strong> <span>APK ファイル、14.7MB</span></a>
+</div>
+<p>バージョン 0.2.0（2026年12月29日）。64ビット版の Android&nbsp;8.0&nbsp;以上で動きます。無料です。広告はなく、通信もしません。</p>
+<p>Google&nbsp;Play の外から入れるアプリです。先に<a href="#install">入れ方</a>を読んでください。実機での動作は<a href="#tested">まだ確かめていません</a>。</p>
+<p class="source">GPLv3 で公開しています。ソースコードの場所は、<a href="https://github.com/chapp3070/joban-tree/tree/android-v0.2.0">この版のアプリ</a>、<a href="https://github.com/yaneurao/YaneuraOu/tree/96b9ae5d83e17a2ff40d1de124f340de7318698c">エンジン（やねうら王）</a>、<a href="https://github.com/chapp3070/joban-tree/blob/android-v0.2.0/engine/build-android.sh">エンジンのビルドの手順</a>です。</p>
+</div>
+<figure class="tree">
+<svg viewBox="0 0 418 674" role="img" aria-labelledby="tree-title">
+<title id="tree-title">横歩取りの研究4本を入れた変化図。16手目の△3三角から、4本の線に分かれる。</title>
+<g class="n"><text x="14" y="30.2">16</text><text x="14" y="70.2">17</text><text x="14" y="110.2">18</text><text x="14" y="150.2">19</text><text x="14" y="190.2">20</text><text x="14" y="230.2">21</text><text x="14" y="270.2">22</text><text x="14" y="310.2">23</text><text x="14" y="350.2">24</text><text x="14" y="390.2">25</text><text x="14" y="430.2">26</text><text x="14" y="470.2">27</text><text x="14" y="510.2">28</text><text x="14" y="550.2">29</text><text x="14" y="590.2">30</text><text x="14" y="630.2">31</text></g>
+<g class="c4"><path class="d" d="M61.2 43.9h0M69.9 44h0M78.5 44h0M87.1 44h0M95.8 44h0M104.4 44h0M113.1 44h0M121.7 44h0M130.3 44h0M139 44h0M147.6 44h0M156.3 44h0M164.9 44h0M173.5 44h0M182.2 44h0M190.8 44h0M199.4 44h0M208.1 44h0M216.7 44h0M225.4 44h0M234 44h0M242.6 44h0M251.3 44h0M259.9 44h0M268.6 44h0M277.2 44h0M285.8 44h0M294.5 44h0M303.1 44h0M311.8 44h0M320.4 44.2h0M328.4 47.2h0M333.3 54.2h0M334.4 77h0M334.4 84.8h0M334.4 92.5h0M334.4 119.5h0M334.4 127.2h0M334.4 135h0M334.4 157h0M334.4 164.8h0M334.4 172.5h0M334.4 199.5h0M334.4 207.2h0M334.4 215h0M334.4 237h0M334.4 244.8h0M334.4 252.5h0M334.4 279.5h0M334.4 287.2h0M334.4 295h0M334.4 317h0M334.4 324.8h0M334.4 332.5h0M334.4 359.5h0M334.4 367.2h0M334.4 375h0M334.4 397h0M334.4 404.8h0M334.4 412.5h0M334.4 439.5h0M334.4 447.2h0M334.4 455h0M334.4 476.8h0M334.4 484.2h0M334.4 491.7h0"/><circle class="s" cx="334.4" cy="66" r="4"/><text class="o" x="347.4" y="70.6">▲3六飛</text><circle class="s" cx="334.4" cy="106" r="6.5"/><text class="m" x="347.4" y="111">△8四飛</text><circle class="s" cx="334.4" cy="146" r="4"/><text class="o" x="347.4" y="150.6">▲2六飛</text><circle class="s" cx="334.4" cy="186" r="6.5"/><text class="m" x="347.4" y="191">△2二銀</text><circle class="s" cx="334.4" cy="226" r="4"/><text class="o" x="347.4" y="230.6">▲8七歩</text><circle class="s" cx="334.4" cy="266" r="6.5"/><text class="m" x="347.4" y="271">△5二玉</text><circle class="s" cx="334.4" cy="306" r="4"/><text class="o" x="347.4" y="310.6">▲3八銀</text><circle class="s" cx="334.4" cy="346" r="6.5"/><text class="m" x="347.4" y="351">△7二銀</text><circle class="s" cx="334.4" cy="386" r="4"/><text class="o" x="347.4" y="390.6">▲5八玉</text><circle class="s" cx="334.4" cy="426" r="6.5"/><text class="m" x="347.4" y="431">△7四歩</text><circle class="s" cx="334.4" cy="466" r="4"/><text class="o" x="347.4" y="470.6">▲1六歩</text><circle class="e" cx="334.4" cy="506" r="6.3"/><text class="m" x="347.4" y="511">△7三桂</text><rect class="t" x="322.4" y="521" width="64" height="21" rx="10.5"/><text class="g" x="354.4" y="535.8">はじめて</text></g>
+<g class="c3"><path class="l" d="M46 66Q46 84 64 84H224.4Q242.4 84 242.4 102V106V346"/><circle class="s" cx="242.4" cy="106" r="6.5"/><text class="m" x="255.4" y="111">△2二銀</text><circle class="s" cx="242.4" cy="146" r="4"/><text class="o" x="255.4" y="150.6">▲3六歩</text><circle class="s" cx="242.4" cy="186" r="6.5"/><text class="m" x="255.4" y="191">△4二玉</text><circle class="s" cx="242.4" cy="226" r="4"/><text class="o" x="255.4" y="230.6">▲3七桂</text><circle class="s" cx="242.4" cy="266" r="6.5"/><text class="m" x="255.4" y="271">△6二銀</text><circle class="s" cx="242.4" cy="306" r="4"/><text class="o" x="255.4" y="310.6">▲3八銀</text><circle class="e" cx="242.4" cy="346" r="6.3"/><text class="m" x="255.4" y="351">△5一金</text><rect class="t" x="230.4" y="361" width="64" height="21" rx="10.5"/><text class="g" x="262.4" y="375.8">日が来た</text></g>
+<g class="c2"><path class="d" d="M60.8 243.8h0M69.1 244h0M77.3 244h0M85.6 244h0M93.8 244h0M102.1 244h0M110.3 244h0M118.6 244h0M126.8 244h0M135.1 244.1h0M143 246.3h0M148.5 252.2h0M150.4 279.5h0M150.4 287.2h0M150.4 295h0M150.4 317h0M150.4 324.8h0M150.4 332.5h0M150.4 359.5h0M150.4 367.2h0M150.4 375h0M150.4 396.8h0M150.4 404.2h0M150.4 411.7h0"/><circle class="s" cx="150.4" cy="266" r="6.5"/><text class="m" x="163.4" y="271">△7四飛</text><circle class="s" cx="150.4" cy="306" r="4"/><text class="o" x="163.4" y="310.6">▲同飛</text><circle class="s" cx="150.4" cy="346" r="6.5"/><text class="m" x="163.4" y="351">△同歩</text><circle class="s" cx="150.4" cy="386" r="4"/><text class="o" x="163.4" y="390.6">▲2四歩</text><circle class="e" cx="150.4" cy="426" r="6.3"/><text class="m" x="163.4" y="431">△2二歩</text><rect class="t" x="138.4" y="441" width="64" height="21" rx="10.5"/><text class="g" x="170.4" y="455.8">はじめて</text></g>
+<g class="c1"><path class="l" d="M46 -4000V626"/><circle class="s" cx="46" cy="66" r="4"/><text class="o" x="59" y="70.6">▲5八玉</text><circle class="s" cx="46" cy="106" r="6.5"/><text class="m" x="59" y="111">△5二玉</text><circle class="s" cx="46" cy="146" r="4"/><text class="o" x="59" y="150.6">▲3六歩</text><circle class="s" cx="46" cy="186" r="6.5"/><text class="m" x="59" y="191">△7六飛</text><circle class="s" cx="46" cy="226" r="4"/><text class="o" x="59" y="230.6">▲7七角</text><circle class="s" cx="46" cy="266" r="6.5"/><text class="m" x="59" y="271">△2六歩</text><circle class="s" cx="46" cy="306" r="4"/><text class="o" x="59" y="310.6">▲3八銀</text><circle class="s" cx="46" cy="346" r="6.5"/><text class="m" x="59" y="351">△7七角成</text><circle class="s" cx="46" cy="386" r="4"/><text class="o" x="59" y="390.6">▲同桂</text><circle class="s" cx="46" cy="426" r="6.5"/><text class="m" x="59" y="431">△5五角</text><circle class="s" cx="46" cy="466" r="4"/><text class="o" x="59" y="470.6">▲2二歩</text><circle class="s" cx="46" cy="506" r="6.5"/><text class="m" x="59" y="511">△7七角成</text><circle class="s" cx="46" cy="546" r="4"/><text class="o" x="59" y="550.6">▲同金</text><circle class="s" cx="46" cy="586" r="6.5"/><text class="m" x="59" y="591">△同飛成</text><circle class="e" cx="46" cy="626" r="6.3"/><text class="o" x="59" y="630.6">▲7八歩</text><rect class="t" x="34" y="641" width="64" height="21" rx="10.5"/><text class="g" x="66" y="655.8">日が来た</text></g>
+<circle class="a" cx="46" cy="26" r="9"/><text class="m" x="61" y="31">△3三角</text>
+</svg>
+<figcaption>横歩取りの研究を4本入れた変化図です。縦が手数で、線の1本が研究手順の1本です。太い字が自分の手、点線はまだ稽古していない手順です。</figcaption>
+</figure>
+</div>
+</header>
+
+<main>
+
+<section class="screens" aria-labelledby="screens">
+<h2 id="screens">おもな画面</h2>
+<ul class="strip" tabindex="0" aria-labelledby="screens">
+<li>
+<picture><source srcset="img/engine-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/engine.webp" width="720" height="1480" alt="盤の下に、相手の手の候補が評価値つきで並ぶ画面"></picture>
+<h3>盤とエンジン</h3>
+<p>やねうら王が端末の中で動き、候補の手と評価値を出します。気になった手は［足す］で研究手順に入ります。</p>
+</li>
+<li>
+<picture><source srcset="img/practice-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/practice.webp" width="720" height="1480" alt="盤の下に「17手目 ▲5八玉 に対して あなたの手は？」と出ている画面"></picture>
+<h3>稽古</h3>
+<p>相手の手は自動で進み、自分の手番で止まります。覚えた手を盤の上で指してください。</p>
+</li>
+<li>
+<picture><source srcset="img/today-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/today.webp" width="720" height="1480" loading="lazy" alt="稽古9本、復習20問、新しい問題5問が、1本の線の上に並ぶ画面"></picture>
+<h3>今日</h3>
+<p>その日の稽古と、次の一手の復習、新しい問題が1本の線に並びます。上から順に進めます。</p>
+</li>
+<li>
+<picture><source srcset="img/stats-dark.webp" media="(prefers-color-scheme: dark)"><img src="img/stats.webp" width="720" height="1480" loading="lazy" alt="次の一手の正答率62%と、20問ごとの折れ線、手筋ごとの正答率の画面"></picture>
+<h3>記録</h3>
+<p>次の一手400問の正答率の移り変わりと、手筋ごとの正答率を見られます。</p>
+</li>
+</ul>
+<div class="more">
+<h3>ほかにできること</h3>
+<ul class="dots">
+<li>香落ちから十枚落ちまでの駒落ちや、途中の局面から研究を始める</li>
+<li>KIF、KI2、CSA、USI の棋譜を、何局もまとめて取り込む</li>
+<li>定跡帳を、ほかの将棋ソフトで開ける KIF に書き出す</li>
+<li>元の Web アプリ「将棋ラボ」のバックアップを読み込む</li>
+</ul>
+</div>
+</section>
+
+<section class="row" aria-labelledby="install">
+<h2 id="install">入れ方</h2>
+<div>
+<p>Android のスマートフォンの Chrome でこのページを開き、次の順に進めてください。▲があなた、△が端末です。</p>
+<ol class="moves">
+<li class="you"><i aria-hidden="true">▲</i><b class="for">あなた：</b><span>［アプリをダウンロード］を押す</span></li>
+<li class="phone"><i aria-hidden="true">△</i><b class="for">端末：</b><span>「有害なファイルの可能性があります」と出る</span></li>
+<li class="you"><i aria-hidden="true">▲</i><b class="for">あなた：</b><span>［ダウンロードを続行］を押し、終わったら［開く］を押す</span></li>
+<li class="phone"><i aria-hidden="true">△</i><b class="for">端末：</b><span>「この提供元からの不明なアプリをインストールすることはできません」と出る（はじめてのときだけ）</span></li>
+<li class="you"><i aria-hidden="true">▲</i><b class="for">あなた：</b><span>［設定］を押し、［この提供元のアプリを許可］をオンにする</span></li>
+<li class="phone"><i aria-hidden="true">△</i><b class="for">端末：</b><span>「このアプリをインストールしますか？」と出る</span></li>
+<li class="you"><i aria-hidden="true">▲</i><b class="for">あなた：</b><span>［インストール］を押す</span></li>
+<li class="phone last"><i aria-hidden="true">△</i><b class="for">端末：</b><span>「アプリをインストールしました」と出る</span></li>
+</ol>
+<p>5手目の許可は、入れ終わったらオフに戻してください。設定アプリの［アプリ］→［特別なアプリアクセス］→［不明なアプリのインストール］にあります。</p>
+<p>Android 15 の Chrome で確かめた手順です。端末やブラウザーによって、文言や順番が違ったり、出ない画面があったりします。</p>
+<div>
+<h3>うまくいかないとき</h3>
+<ul class="dots">
+<li>［開く］を押しそびれたら、Chrome の右上のメニューの［ダウンロード］から開けます。</li>
+<li>ファイルを開いても「不明なアプリのインストール」の画面に戻るときは、その画面を閉じて、もう一度ファイルを開いてください。</li>
+<li>Google Play プロテクトからスキャンをすすめられたら、スキャンしてから入れてください。</li>
+<li>Galaxy で「アプリをインストールできない」と出たら、設定アプリの［セキュリティおよびプライバシー］→［自動ブロッカー］をいったんオフにし、入れ終わったらオンに戻してください（<a href="https://www.samsung.com/jp/support/mobile-devices/protect-your-galaxy-device-with-the-new-auto-blocker-feature/">サムスンの説明</a>）。</li>
+</ul>
+</div>
+</div>
+</section>
+
+<section class="row" aria-labelledby="update">
+<h2 id="update">更新とデータ</h2>
+<div>
+<p>更新の知らせは出ません。新しい版は、このページに置きます。今のアプリを消さずに同じ手順で進めると、最後に「このアプリを更新しますか？」と出ます。［更新］を押せば、研究手順も稽古の記録も残ります。</p>
+<p>アプリを消すと、中のデータも消えます。消す前や機種を変える前に、右上の歯車から［バックアップと書き出し］を開き、［バックアップを書き出す］でファイルに残してください。</p>
+</div>
+</section>
+
+<section class="row" aria-labelledby="tested">
+<h2 id="tested">動作の確認</h2>
+<div>
+<p>Android 8.0、15、17 のエミュレーターに、ここで配っている APK を入れて、画面、保存、エンジンの動きを確かめました。</p>
+<p>実機ではまだ確かめていません。エミュレーターと実機では CPU の種類が違うので、実機ではエンジンが動かないおそれがあります。駒音と振動も未確認です。</p>
+</div>
+</section>
+
+<section class="row" aria-labelledby="license">
+<h2 id="license">元のアプリとライセンス</h2>
+<div>
+<p>将棋ラボ・改は、skiri7kenteki さんの Web アプリ<a href="https://github.com/skiri7kenteki/joban-tree">「将棋ラボ」</a>（v0.82.1）を、2026年12月に Android 向けに作り直した改造版です。次の一手の問題、戦型、見本の定跡は、元のアプリのデータを使っています。元のアプリの作者は、この改造版の制作と配布に関わっていません。</p>
+<p>Copyright © 2026 skiri7kenteki（元のアプリ）、chapp3070（改造した部分）。<a href="https://github.com/chapp3070/joban-tree/blob/android-v0.2.0/LICENSE">GNU General Public License バージョン3（GPLv3）</a>で公開しています。だれでも GPLv3 の条件で使い、直し、配れます。動作は保証しません。</p>
+<dl class="parts">
+<div><dt>やねうら王（将棋エンジン）</dt><dd>GPLv3</dd></div>
+<div><dt>つようら王11micro・mini（評価関数）</dt><dd>MIT License</dd></div>
+<div><dt>tsshogi（棋譜の読み書き。Kotlin に書き直したもの）</dt><dd>MIT License</dd></div>
+<div><dt>Noto Serif JP（見出しと駒の文字）</dt><dd>SIL Open Font License 1.1</dd></div>
+<div><dt>AndroidX、Jetpack Compose、Kotlin</dt><dd>Apache License 2.0</dd></div>
+</dl>
+<p>それぞれのライセンスの全文は、アプリの設定から［ライセンスとソースコード］を開くと読めます。</p>
+</div>
+</section>
+
+<section class="row" aria-labelledby="contact">
+<h2 id="contact">連絡先</h2>
+<div>
+<p>不具合の報告や、権利についての連絡は、<a href="https://github.com/chapp3070/shogilab-kai/issues">このサイトの GitHub の Issues</a> へお願いします。元のアプリの作者には送らないでください。</p>
+<p>書き込むには GitHub のアカウントが要ります。だれでも読める場所なので、個人の情報は書かないでください。</p>
+</div>
+</section>
+
+<section class="row" aria-labelledby="file">
+<h2 id="file">ファイルの確認</h2>
+<div>
+<p>ダウンロードしたファイルが、ここで配っているものと同じかを確かめるための値です。</p>
+<dl class="hash">
+<dt>ファイル名と大きさ</dt><dd>shogilabkai-0.2.0.apk、14,706,534 バイト</dd>
+<dt>ファイルの SHA-256</dt><dd><code>c17dd2e1b1c2bf3bfccf33bd5282112d4938b2889b4ff7db422411b5e013b8f3</code></dd>
+<dt>署名の証明書（Android Debug）の SHA-256</dt><dd><code>2abe8d62c063eeb6f4f7249987179b2fb95eb11f70294cfb69e191e4f5d51943</code></dd>
+</dl>
+</div>
+</section>
+
+</main>
+
+<footer>
+<p><a href="https://github.com/chapp3070/shogilab-kai">このページのソース</a></p>
+</footer>
+
+</body>
+</html>
