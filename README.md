@@ -13,11 +13,11 @@ Android アプリ「将棋ラボ・改」を配るための、1枚だけのペ�
 ### 1. APK を作る（joban-tree で）
 
 1. `android/app/build.gradle.kts` の `versionCode` を1つ増やし、`versionName` を新しい版にする
-2. joban-tree の README の「配布用の APK を作る」のとおりに作り、`shogilabkai-0.3.0.apk` という名前にする
-3. **前の版と同じ鍵で署名できているかを確かめる。** 次のコマンドで出る証明書の SHA-256 が、このページの「署名の証明書」の値と同じならよい。違う鍵で署名すると、更新として入れられず、入れ直した人のデータが消える
+2. joban-tree の README の「[配布用の APK を作る](https://github.com/chapp3070/joban-tree/blob/feat/start-positions/README.md#配布用の-apk-を作る)」のとおりに作り、`shogilabkai-0.3.0.apk` という名前にする。鍵は、前の版と同じ `debug.keystore` を使う（新しく作らない）
+3. **前の版と同じ鍵で署名できているかを確かめる。** 次のコマンドで出る証明書の SHA-256 が、このページの「署名の証明書」の値と同じならよい。違う鍵で署名すると、更新として入れられず、入れ直した人のデータが消える（`ANDROID_HOME` は、Android の開発ツールを入れたフォルダ）
 
 ```
-apksigner verify --print-certs shogilabkai-0.3.0.apk
+"$ANDROID_HOME/build-tools/37.0.0/apksigner.bat" verify --print-certs shogilabkai-0.3.0.apk
 ```
 
 ### 2. GitHub Releases に置く
